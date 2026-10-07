@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && nodemon index.js",
+    "dev": "node init && nodemon index.js",
     "prod": "node index.js",
     "seed:officer": "node seedOfficer.js",
     "seed:sensors": "node seedSensors.js"
